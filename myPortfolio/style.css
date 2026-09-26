@@ -1,0 +1,177 @@
+   
+        
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: "Poppins", sans-serif;
+          font-weight: 500;
+          font-style: normal;
+        line-height: 1.6;
+    }
+
+    
+    nav {
+        padding: 5px 65px;
+        display: flex;
+        justify-content: space-between;
+        background-color: #FFFFFF;
+    }
+    
+    nav a {
+        color: rgb(47, 47, 47);
+        position: relative;
+        text-decoration: none;
+        font-size: 1.1em;
+        color: #8591a3;
+;
+    }
+    nav a:hover{
+        color: #007bff;
+    }
+    nav a::after{
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 2px;
+        left: 0;
+        background-color: #007bff;
+        transition: width 0.3s ease;
+    }
+    nav a:hover::after{
+        width: 100%;
+        
+
+    }
+    .logo{
+        display: flex;
+        font-weight: 700;
+        font-size: 50px;
+        border: #FFFFFF;
+        position: relative;
+    }
+    .D1{
+        color: #007bff;
+        -webkit-text-stroke: white 0.9px;
+        position: absolute;
+        top: 0px;
+        left: -38px;
+    }
+    .D2{
+        border: white;
+        color: #007bff;
+        margin-left: -10px;
+
+    }
+    .name{
+        padding: 10px;
+    }
+    .nameLogo{
+        display: flex;
+        gap: 5px;
+        
+    }
+    .myName{
+        font-weight: 700;
+        font-size: 20px;
+    }
+    .course{
+        color: #8591a3;
+        font-size: 15px;
+    }
+    .navigate{
+        display: flex;
+        gap:20px;
+        padding: 25px;
+
+    }
+
+    
+
+    footer {
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 90px;
+    }
+    main
+    {
+        display: flex;
+        justify-content: space-around;
+        gap: 20px;
+        padding: 13px 20px;
+        height: 387px;
+        max-width: 1200px;
+        margin: 0px auto;
+        grid-template-columns: 30% 30% 30%;    
+        row-gap: 15px;
+        column-gap: 15px;
+        background-color: #f6f9fb;
+        }
+    .hello_Name p{
+        margin-top: -20px;
+        margin-bottom: -15px;
+    }
+    .hello{
+        color: #2958a2;
+        font-weight: 600;
+    }
+    .hello_Name{
+        display: flex;
+        gap: 8px;
+    }
+    .helloName1{
+        font-weight: 900;
+        font-size: 70px;
+        color: #18293f;
+        -webkit-text-stroke: 1px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .helloName2{
+        font-weight: 900;
+        font-size: 70px;
+        color: #046cdc;
+        -webkit-text-stroke: 1px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .helloIt{
+        color: #171d2b;
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+    .container1{
+        width: 500px;
+        height: 500px;
+    }
+    .helloIntro{
+        font-size: 15px;
+        color: #787f8b;
+    }
+    .projects {
+        width: 180px;
+        height: 35px;
+        border-radius: 11px;
+        padding: 2px;
+        border:none;
+
+    }
+       @media (max-width: 768px) {
+        nav {
+            flex-direction: column;
+            gap: 10px;
+            text-align: center;
+        }
+        main {
+            flex-direction: column;
+        }
+        .vehicle-card {
+            width: 100%;
+        }
+    }
+
+    
