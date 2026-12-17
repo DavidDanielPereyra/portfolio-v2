@@ -348,12 +348,11 @@ gap: 35px;
 }
 
 .hero__image {
-max-width: 320px;
-justify-self: start;
+  display:none;
 }
 
 .hero__title {
-font-size: clamp(3.5rem, 13vw, 6rem);
+font-size: clamp(3.5rem, 13vw, 12rem) ;
 }
 }
 .scroll-ind {
